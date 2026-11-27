@@ -1,0 +1,60 @@
+.floating-actions {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--glass-shadow);
+  z-index: 90;
+}
+
+.floating-action-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  background: transparent;
+  transition:
+    background-color 0.25s var(--ease-smooth),
+    color 0.25s var(--ease-smooth),
+    transform 0.25s var(--ease-smooth);
+}
+
+.floating-action-btn:hover {
+  background: var(--pink-main);
+  transform: scale(1.08);
+}
+
+.floating-action-btn.is-active {
+  background: rgba(233, 80, 145, 0.24);
+  color: var(--pink-light);
+}
+
+.floating-action-btn.is-active:hover {
+  background: var(--pink-deep);
+  color: var(--white);
+}
+
+@media (max-width: 768px) {
+  .floating-actions {
+    right: 14px;
+    bottom: 14px;
+    flex-direction: row;
+    padding: 6px;
+  }
+
+  .floating-action-btn {
+    width: 40px;
+    height: 40px;
+  }
+}

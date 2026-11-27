@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2A2A2A"/>
+      <stop offset="100%" stop-color="#191919"/>
+    </linearGradient>
+    <linearGradient id="pinkGlow" x1="60" y1="40" x2="340" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F36AA5"/>
+      <stop offset="100%" stop-color="#A83265"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgGrad)"/>
+  <circle cx="200" cy="200" r="176" stroke="#E95091" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="6 8"/>
+  <circle cx="200" cy="146" r="58" fill="url(#pinkGlow)" fill-opacity="0.9"/>
+  <path d="M96 340C96 276 142 232 200 232C258 232 304 276 304 340" fill="url(#pinkGlow)" fill-opacity="0.82"/>
+  <text x="200" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="42">NG</text>
+</svg>
