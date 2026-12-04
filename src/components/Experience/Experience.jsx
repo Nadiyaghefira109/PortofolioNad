@@ -10,7 +10,7 @@ const EXPERIENCES = [
   {
     role: 'UKM Pers SUKMA – Divisi Pembuatan Berita',
     org: 'Unit Kegiatan Mahasiswa Politeknik Negeri Lampung',
-    period: '2025 – 2026',
+    period: '2024 – 2025',
     desc: 'Membantu pembuatan berita, publikasi informasi, serta dokumentasi berbagai kegiatan kampus.',
   },
   {
