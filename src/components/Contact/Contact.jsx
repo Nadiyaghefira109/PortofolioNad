@@ -1,5 +1,5 @@
 import { ArrowUpRight, Mail } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from '../Icons/BrandIcons';
+import { GithubIcon, LinkedinIcon, WhatsappIcon } from '../Icons/BrandIcons';
 import './Contact.css';
 
 const CONTACT_CHANNELS = [
@@ -40,6 +40,24 @@ export default function Contact() {
           </div>
 
           <div className="contact-links">
+            <a
+              href="https://api.whatsapp.com/send/?phone=6281367365235&text=Halo%20Nadiya%2C%20saya%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi%20lebih%20lanjut.&type=phone_number&app_absent=0"
+              target="_blank"
+              rel="noreferrer"
+              className="contact-link-card"
+            >
+              <div className="contact-link-left">
+                <div className="contact-icon-box">
+                  <WhatsappIcon size={20} />
+                </div>
+                <div>
+                  <span className="contact-label">WhatsApp</span>
+                  <span className="contact-value">081367365235</span>
+                </div>
+              </div>
+              <ArrowUpRight size={18} color="#F36AA5" />
+            </a>
+
             {CONTACT_CHANNELS.map((item) => {
               const Icon = item.icon;
               return (

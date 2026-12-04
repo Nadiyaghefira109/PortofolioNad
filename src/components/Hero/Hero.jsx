@@ -1,5 +1,5 @@
 import { Download, Mail } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from '../Icons/BrandIcons';
+import { GithubIcon, LinkedinIcon, WhatsappIcon } from '../Icons/BrandIcons';
 import Navbar from '../Navbar/Navbar';
 import profileImg from '../../assets/images/profile.jpg';
 import heroBgImg from '../../assets/images/hero-bg.jpg';
@@ -49,6 +49,16 @@ export default function Hero() {
               title="Email"
             >
               <Mail size={18} />
+            </a>
+            <a
+              href="https://api.whatsapp.com/send/?phone=6281367365235&text=Halo%20Nadiya%2C%20saya%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi%20lebih%20lanjut.&type=phone_number&app_absent=0"
+              target="_blank"
+              rel="noreferrer"
+              className="hero-social-link"
+              aria-label="WhatsApp"
+              title="WhatsApp"
+            >
+              <WhatsappIcon size={18} />
             </a>
           </div>
         </div>
